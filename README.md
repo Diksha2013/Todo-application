@@ -121,14 +121,17 @@ Only the `.env.example` files are committed. Never commit real secrets.
 
 ## Screenshots
 
-Add screenshots of the login page, dashboard and profile page here, for example:
 
 ```
-[Register](screenshots/Register.png)
+### Register
+![Register](screenshots/Register.png)
 
-[Login](screenshots/Login.png)
+### Login
+![Login](screenshots/Login.png)
 
+### Dashboard
 [Dashboard](screenshots/dashboard.png)
 
+### Profile
 [Profile](screenshots/Profile.png)
 ```
