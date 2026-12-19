@@ -130,8 +130,8 @@ Only the `.env.example` files are committed. Never commit real secrets.
 ![Login](screenshots/Login.png)
 
 ### Dashboard
-[Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.png)
 
 ### Profile
-[Profile](screenshots/Profile.png)
+![Profile](screenshots/Profile.png)
 ```
