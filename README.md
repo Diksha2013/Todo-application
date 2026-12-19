@@ -121,8 +121,6 @@ Only the `.env.example` files are committed. Never commit real secrets.
 
 ## Screenshots
 
-
-```
 ### Register
 ![Register](screenshots/Register.png)
 
@@ -134,4 +132,3 @@ Only the `.env.example` files are committed. Never commit real secrets.
 
 ### Profile
 ![Profile](screenshots/Profile.png)
-```
